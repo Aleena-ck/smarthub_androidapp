@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "90105750083",
+    "project_id": "smarthub-6ea55",
+    "storage_bucket": "smarthub-6ea55.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:90105750083:android:586810faf4944cf88a2af6",
+        "android_client_info": {
+          "package_name": "com.example.mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "90105750083-gjjgf2resvifb5oiidkgd5mfae494j32.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.mobile",
+            "certificate_hash": "033f90ae91bc3945ce85be118ec9a477510b9039"
+          }
+        },
+        {
+          "client_id": "90105750083-a56ov5hn8614vki1e3jmc9r7g83524hr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWq11q-o3rCR8j6bKWVfKD8t8bdb6T0o4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "90105750083-a56ov5hn8614vki1e3jmc9r7g83524hr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:90105750083:android:31f0dff2bf91bcee8a2af6",
+        "android_client_info": {
+          "package_name": "com.smarthub.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "90105750083-a56ov5hn8614vki1e3jmc9r7g83524hr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWq11q-o3rCR8j6bKWVfKD8t8bdb6T0o4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "90105750083-a56ov5hn8614vki1e3jmc9r7g83524hr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
